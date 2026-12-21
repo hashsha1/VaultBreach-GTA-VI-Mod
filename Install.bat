@@ -123,7 +123,7 @@ echo     %MODS_DIR%\VaultBreach.asi
 echo     %MODS_DIR%\VaultBreach.ini
 echo.
 echo   Ingame:
-echo     - 2 Haftbomben (C4) an eine Bank-Tresortuer kleben und zuenden
+echo     - Haftbombe (C4) an eine Bank-Tresortuer kleben und zuenden
 echo     - EINFG (Insert) laedt die Mod im Spiel neu und schliesst Tueren
 echo     - Alle Optionen sind in VaultBreach.ini anpassbar
 echo ====================================================================

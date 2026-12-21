@@ -10,8 +10,8 @@ A standalone **C++ ASI mod** for **GTA VI (VODKA + ViceHook)** that lets you bre
 
 - **100% Standalone:** Only depends on `ViceHook.dll` (no Kerosene or VISE required).
 - **All 4 Leonida Bank Vault Door Models Supported:** Automatically detects `0x88F8E77793317CE0`, `0xEE9320A659DC5F42`, `0x6019027016986FC1`, and `0xAC811E2FB2108556`.
-- **Requires 2 Sticky Bombs (C4)** *(configurable)*:
-  - Works both when planting **2 C4 at once** and detonating together, or detonating **2 separate C4 sequentially** (after the first blast the door holds with a `1/2` status notice).
+- **Sticky Bomb (C4) Breaching** *(configurable)*:
+  - Blow open bank vault doors with **1 Sticky Bomb (C4)** by default (configurable from `1` to `5` in `VaultBreach.ini`, supporting both simultaneous and sequential blasts).
 - **Native GTA VI Door System & Interior Preloading:**
   - Pins the vault interior before breaching (`PIN_INTERIOR`) and swings the door open through the game's own door system up to **90°** (with automatic rotation fallback).
 - **Wanted Level:** Grants **3 wanted stars** on breach by default (configurable in `VaultBreach.ini`).
@@ -56,7 +56,7 @@ Run **`Uninstall.bat`** and enter your VODKA folder path, or manually delete `Va
 ## How to Use
 
 1. Walk up to any bank vault door.
-2. Plant **2 Sticky Bombs (C4)** on the door and detonate (or detonate 1 C4 first, then a second one).
+2. Plant a **Sticky Bomb (C4)** on the door and detonate.
 3. The vault door swings open and you receive **3 wanted stars**.
 4. Loot the **Marked Bills** from the cash cart with **`F`** (a single duffel bag holds 20 individual bundles = 4 full 5-stacks = `$36,000`).
 5. Press **`Insert`** to hot-reload `VaultBreach.ini` changes in-game; previously opened vault doors will close automatically.
@@ -72,7 +72,7 @@ Run **`Uninstall.bat`** and enter your VODKA folder path, or manually delete `Va
 | `VaultDoorHashes` | `0x88F8...,0xEE93...,0x6019...,0xAC81...` | 64-bit model hashes of the bank vault doors |
 | `VaultCartHashes` | `0x084638FBEBC5B0B0` | 64-bit model hash of the vault cash cart |
 | `RequireStickyBomb` | `1` | `1` = Sticky Bombs only, `0` = any explosion |
-| `RequiredStickyBombs` | `2` | Number of Sticky Bombs required to breach (`1`–`5`) |
+| `RequiredStickyBombs` | `1` | Number of Sticky Bombs required to breach (`1`–`5`) |
 | `TriggerRadius` | `3.2` | Detection radius around the vault door (meters) |
 | `DoorOpenAngle` | `90.0` | Maximum door opening angle in degrees (max `90.0`) |
 | `AutoSwingDirection` | `1` | Automatically choose swing direction based on hinge side |

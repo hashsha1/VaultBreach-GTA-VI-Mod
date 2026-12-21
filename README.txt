@@ -4,7 +4,7 @@ VaultBreach Mod (GTA VI / VODKA + ViceHook)
 Standalone ASI-Mod fuer VODKA + ViceHook (keine Abhaengigkeit von Kerosene).
 
 Funktionen:
-- Bank-Tresortueren in Leonida mit 2 Haftbomben (C4) aufsprengen (gleichzeitig oder nacheinander)
+- Bank-Tresortueren in Leonida mit Haftbomben (C4) aufsprengen (Standard: 1 C4, in der INI auf 1-5 einstellbar)
 - Oeffnet Tresortueren ueber das GTA-VI-Tuersystem (max. 90 Grad) und laedt das Tresor-Interior vor
 - 3 Fahndungssterne beim Aufsprengen (in VaultBreach.ini einstellbar)
 - Prueft den Geldwagen im Tresor: liegt bereits Spielgeld drauf, wird nichts doppelt gespawnt
