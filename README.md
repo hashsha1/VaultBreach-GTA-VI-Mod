@@ -18,7 +18,7 @@ A standalone **C++ ASI mod** for **GTA VI (VODKA + ViceHook)** that lets you bre
 - **Smart Vault Cart Loot (Marked Bills):**
   - Inspects the bank vault cash cart (`0x084638FBEBC5B0B0`) after the door swings open.
   - **If native game cash is already on the cart** (e.g., during a Yasmani armored truck event), **nothing extra is spawned**.
-  - **If the cart is empty**, spawns **4 to 8 random full 5-bundle stacks** of native Marked Bills (`0x96CBFC2474941578`, `$1,800 × 5 = $9,000` per `F` pickup, **$36,000 – $72,000** total), fully lootable with the game's native **`F`** prompt.
+  - **If the cart is empty**, spawns **2 to 3 random full 5-bundle stacks** of native Marked Bills (`0x96CBFC2474941578`, `$1,800 × 5 = $9,000` per `F` pickup, **$18,000 – $27,000** total in just **2–3 `F` pickups**), aligned cleanly in a single row and fully lootable with the game's native **`F`** prompt.
 - **Clean Hot-Reload (`Insert`):**
   - Reloading plugins automatically closes previously breached vault doors and cleans up any remaining spawned bill stacks.
 
@@ -87,8 +87,8 @@ Run **`Uninstall.bat`** and enter your VODKA folder path, or manually delete `Va
 | Option | Default | Description |
 |---|---|---|
 | `EnableCustomLoot` | `1` | `1` = spawn full 5-bundle stacks on empty carts, `0` = off |
-| `MinFullBundles` | `4` | Minimum number of full 5-stacks (`4` = `$36,000`) |
-| `MaxFullBundles` | `8` | Maximum number of full 5-stacks (`8` = `$72,000`) |
+| `MinFullBundles` | `2` | Minimum number of full 5-stacks (`2` = `$18,000`, 2× `F`) |
+| `MaxFullBundles` | `3` | Maximum number of full 5-stacks (`3` = `$27,000`, 3× `F`) |
 | `BillModel` | `0x96CBFC2474941578` | Native bill prop hash (`$1,800` each → `$9,000` per 5-stack) |
 | `BillValue` | `1800` | Dollar value per individual bundle (used for logs/notifications) |
 | `CartSearchRadius` | `14.0` | Search radius for the vault cash cart (meters) |
